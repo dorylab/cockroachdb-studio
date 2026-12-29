@@ -1,0 +1,11 @@
+{
+    "name": "dory-postgres-client",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "dependencies": {
+        "@types/pg-cursor": "2.7.2",
+        "pg": "8.20.0",
+        "pg-cursor": "2.22.1"
+    }
+}
